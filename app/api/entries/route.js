@@ -1,20 +1,18 @@
 import { NextResponse } from "next/server";
-import { getEntries, addEntry, updateEntry, deleteEntry } from "@/lib/sheets";
+import { getEntries, addEntry, updateEntry, deleteEntry, getTeam } from "@/lib/sheets";
 
-// Always run fresh — never cache the sheet data.
 export const dynamic = "force-dynamic";
 
 function checkPasscode(req, body) {
   const expected = process.env.WRITE_PASSCODE || "";
-  const given =
-    req.headers.get("x-passcode") || (body && body.passcode) || "";
+  const given = req.headers.get("x-passcode") || (body && body.passcode) || "";
   return expected.length > 0 && given === expected;
 }
 
 export async function GET() {
   try {
-    const entries = await getEntries();
-    return NextResponse.json({ entries });
+    const [entries, team] = await Promise.all([getEntries(), getTeam()]);
+    return NextResponse.json({ entries, team });
   } catch (err) {
     return NextResponse.json({ error: err.message }, { status: 500 });
   }
@@ -25,6 +23,9 @@ export async function POST(req) {
     const body = await req.json();
     if (!checkPasscode(req, body)) {
       return NextResponse.json({ error: "Wrong passcode." }, { status: 401 });
+    }
+    if (!body.employee) {
+      return NextResponse.json({ error: "Employee is required." }, { status: 400 });
     }
     if (!body.date) {
       return NextResponse.json({ error: "Date is required." }, { status: 400 });

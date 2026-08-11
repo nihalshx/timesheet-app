@@ -1,43 +1,43 @@
-ID,Date,Day,Hours,Details,Status
-20260701,2026-07-01,Wednesday,8,"Set up Flutter project structure for the Zerveazy employee app; configured folders, theming and routing",Working
-20260702,2026-07-02,Thursday,8,Built login and authentication screen; token storage and session handling,Working
-20260703,2026-07-03,Friday,7,Home module menu grid layout and navigation to each module,Working
-20260704,2026-07-04,Saturday,8,Profile screen: employee details view and change-password flow,Working
-20260705,2026-07-05,Sunday,,,Weekly Off
-20260706,2026-07-06,Monday,9,Dashboard main screen: KPI summary cards and date-range filter,Working
-20260707,2026-07-07,Tuesday,8,Dashboard graph view using fl_chart; revenue and booking trend charts,Working
-20260708,2026-07-08,Wednesday,8,"My Tasks list screen: pending tasks, customer and date filters, pagination",Working
-20260709,2026-07-09,Thursday,9,Task status update flow and API integration for task list,Working
-20260710,2026-07-10,Friday,8,Completed Tasks list and task detail popup screen,Working
-20260711,2026-07-11,Saturday,7,My Booking calendar screen with Daily/Weekly/Monthly filter,Working
-20260712,2026-07-12,Sunday,7,Booking detail view and minor UI fixes on calendar cells,Working
-20260713,2026-07-13,Monday,,,Weekly Off
-20260714,2026-07-14,Tuesday,9,"Book by QR screen: camera scanner, permission handling and torch toggle",Working
-20260715,2026-07-15,Wednesday,8,"Sales / Add Order screen: customer search, order date, item selection",Working
-20260716,2026-07-16,Thursday,8,Sales order submit flow and API integration; error handling,Working
-20260717,2026-07-17,Friday,9,My Leaves list and Apply Leave form with session and date pickers,Working
-20260718,2026-07-18,Saturday,7,Employee Advance list and Add Payment Request popup,Working
-20260719,2026-07-19,Sunday,,,Annual Leave
-20260720,2026-07-20,Monday,9,Notifications module: alerts/notifications tabs and unread badge,Working
-20260721,2026-07-21,Tuesday,8,FCM push notification setup and deep link to source screen,Working
-20260722,2026-07-22,Wednesday,8,Started Receptionist role: home grid and Dashboard reuse,Working
-20260723,2026-07-23,Thursday,9,Billing module: pending / partially paid / completed tabs,Working
-20260724,2026-07-24,Friday,8,"Billing detail view, edit bill and refund flow",Working
-20260725,2026-07-25,Saturday,8,Bill WhatsApp share and receipt PDF print layout,Working
-20260726,2026-07-26,Sunday,7,Quick Sale cart screen with add Service / Package / Product / Membership buttons,Working
-20260727,2026-07-27,Monday,9,"Quick Sale: add-service selection flow (category, service, employee)",Working
-20260728,2026-07-28,Tuesday,8,Quick Sale: prepaid and instant package add flows,Working
-20260729,2026-07-29,Wednesday,8,"Customers module: list, add customer and edit customer forms",Working
-20260730,2026-07-30,Thursday,9,Customer preferences section and customer detail view,Working
-20260731,2026-07-31,Friday,8,"Customer Payments list, payment detail and edit screens",Working
-20260801,2026-08-01,Saturday,8,"Expenses module: list, add expense, parent category and currency pickers",Working
-20260802,2026-08-02,Sunday,,,Weekly Off
-20260803,2026-08-03,Monday,9,"Incomes module: list, add income and category pickers",Working
-20260804,2026-08-04,Tuesday,8,Services list and service detail view; end-to-end navigation testing,Working
-20260805,2026-08-05,Wednesday,8,API integration pass across Receptionist screens; fixed model parsing bugs,Working
-20260806,2026-08-06,Thursday,9,Built role-based permission handling and screen visibility per role,Working
-20260807,2026-08-07,Friday,8,Regression testing on booking and billing flows; logged and fixed UI bugs,Working
-20260808,2026-08-08,Saturday,7,Progress tracker sheets review and sync with team; small refactors,Working
-20260809,2026-08-09,Sunday,7,"Code cleanup, widget refactoring and state-management improvements",Working
-20260810,2026-08-10,Monday,,,Sick Leave
-20260811,2026-08-11,Tuesday,8,"Team meeting, demo of completed modules and planning next sprint",Working
+ID,Employee,Date,Day,Hours,Details,Status
+20260701,Nihal,2026-07-01,Wednesday,8,"Set up Flutter project structure for the Zerveazy employee app; configured folders, theming and routing",Working
+20260702,Nihal,2026-07-02,Thursday,8,Built login and authentication screen; token storage and session handling,Working
+20260703,Nihal,2026-07-03,Friday,7,Home module menu grid layout and navigation to each module,Working
+20260704,Nihal,2026-07-04,Saturday,8,Profile screen: employee details view and change-password flow,Working
+20260705,Nihal,2026-07-05,Sunday,,,Weekly Off
+20260706,Nihal,2026-07-06,Monday,9,Dashboard main screen: KPI summary cards and date-range filter,Working
+20260707,Nihal,2026-07-07,Tuesday,8,Dashboard graph view using fl_chart; revenue and booking trend charts,Working
+20260708,Nihal,2026-07-08,Wednesday,8,"My Tasks list screen: pending tasks, customer and date filters, pagination",Working
+20260709,Nihal,2026-07-09,Thursday,9,Task status update flow and API integration for task list,Working
+20260710,Nihal,2026-07-10,Friday,8,Completed Tasks list and task detail popup screen,Working
+20260711,Nihal,2026-07-11,Saturday,7,My Booking calendar screen with Daily/Weekly/Monthly filter,Working
+20260712,Nihal,2026-07-12,Sunday,7,Booking detail view and minor UI fixes on calendar cells,Working
+20260713,Nihal,2026-07-13,Monday,,,Weekly Off
+20260714,Nihal,2026-07-14,Tuesday,9,"Book by QR screen: camera scanner, permission handling and torch toggle",Working
+20260715,Nihal,2026-07-15,Wednesday,8,"Sales / Add Order screen: customer search, order date, item selection",Working
+20260716,Nihal,2026-07-16,Thursday,8,Sales order submit flow and API integration; error handling,Working
+20260717,Nihal,2026-07-17,Friday,9,My Leaves list and Apply Leave form with session and date pickers,Working
+20260718,Nihal,2026-07-18,Saturday,7,Employee Advance list and Add Payment Request popup,Working
+20260719,Nihal,2026-07-19,Sunday,,,Annual Leave
+20260720,Nihal,2026-07-20,Monday,9,Notifications module: alerts/notifications tabs and unread badge,Working
+20260721,Nihal,2026-07-21,Tuesday,8,FCM push notification setup and deep link to source screen,Working
+20260722,Nihal,2026-07-22,Wednesday,8,Started Receptionist role: home grid and Dashboard reuse,Working
+20260723,Nihal,2026-07-23,Thursday,9,Billing module: pending / partially paid / completed tabs,Working
+20260724,Nihal,2026-07-24,Friday,8,"Billing detail view, edit bill and refund flow",Working
+20260725,Nihal,2026-07-25,Saturday,8,Bill WhatsApp share and receipt PDF print layout,Working
+20260726,Nihal,2026-07-26,Sunday,7,Quick Sale cart screen with add Service / Package / Product / Membership buttons,Working
+20260727,Nihal,2026-07-27,Monday,9,"Quick Sale: add-service selection flow (category, service, employee)",Working
+20260728,Nihal,2026-07-28,Tuesday,8,Quick Sale: prepaid and instant package add flows,Working
+20260729,Nihal,2026-07-29,Wednesday,8,"Customers module: list, add customer and edit customer forms",Working
+20260730,Nihal,2026-07-30,Thursday,9,Customer preferences section and customer detail view,Working
+20260731,Nihal,2026-07-31,Friday,8,"Customer Payments list, payment detail and edit screens",Working
+20260801,Nihal,2026-08-01,Saturday,8,"Expenses module: list, add expense, parent category and currency pickers",Working
+20260802,Nihal,2026-08-02,Sunday,,,Weekly Off
+20260803,Nihal,2026-08-03,Monday,9,"Incomes module: list, add income and category pickers",Working
+20260804,Nihal,2026-08-04,Tuesday,8,Services list and service detail view; end-to-end navigation testing,Working
+20260805,Nihal,2026-08-05,Wednesday,8,API integration pass across Receptionist screens; fixed model parsing bugs,Working
+20260806,Nihal,2026-08-06,Thursday,9,Built role-based permission handling and screen visibility per role,Working
+20260807,Nihal,2026-08-07,Friday,8,Regression testing on booking and billing flows; logged and fixed UI bugs,Working
+20260808,Nihal,2026-08-08,Saturday,7,Progress tracker sheets review and sync with team; small refactors,Working
+20260809,Nihal,2026-08-09,Sunday,7,"Code cleanup, widget refactoring and state-management improvements",Working
+20260810,Nihal,2026-08-10,Monday,,,Sick Leave
+20260811,Nihal,2026-08-11,Tuesday,8,"Team meeting, demo of completed modules and planning next sprint",Working
